@@ -5,13 +5,14 @@ import {
   FaReact,
   FaHtml5,
   FaCss3Alt,
-  FaGithub,
 } from "react-icons/fa";
 
 import {
   SiSpringboot,
   SiMysql,
   SiJavascript,
+  SiMongodb,
+  SiPython,
 } from "react-icons/si";
 
 function App() {
@@ -21,13 +22,15 @@ function App() {
       <nav className="navbar">
         <div className="logo">Fazeela.dev</div>
 
-        <div className="nav-links">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </div>
+  <div className="nav-links">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#contact">Contact</a>
+</div>
       </nav>
 
       {/* Hero Section */}
@@ -63,7 +66,7 @@ function App() {
     fontSize: "4.5rem",
     marginBottom: "10px",
     lineHeight: "1.1",
-    whiteSpace: "nowrap",
+    whiteSpace: "normal",
   }}
 >
   M. Fazeela Muskan
@@ -78,18 +81,20 @@ function App() {
             Java Full Stack Developer
           </h2>
 
-          <p
-            style={{
-              lineHeight: "1.8",
-              color: "#CBD5E1",
-              fontSize: "1.1rem",
-            }}
-          >
-            Passionate Java Full Stack Developer skilled in React.js,
-            Spring Boot, Java, MySQL and Data Structures & Algorithms.
-            Focused on building scalable web applications and
-            continuously improving problem-solving skills.
-          </p>
+       <p
+  style={{
+    lineHeight: "1.8",
+    color: "#CBD5E1",
+    fontSize: "1.1rem",
+  }}
+>
+  I am a B.Tech Computer Science and Engineering (Data Science)
+  student with a strong interest in software development.
+  I have hands-on experience with Java, React.js, Spring Boot,
+  MERN Stack, MySQL and MongoDB. I enjoy building practical
+  applications, solving problems and continuously learning
+  new technologies.
+</p>
 
          <div
   style={{
@@ -210,11 +215,13 @@ function App() {
       marginBottom: "60px",
     }}
   >
-    I am Fazeela Muskan, a B.Tech Computer Science (Data Science)
-    student with a CGPA of 9.08. Passionate about Java Full Stack
-    Development, I enjoy building scalable web applications using
-    React.js, Spring Boot, and MySQL while continuously improving
-    my problem-solving skills through Data Structures and Algorithms.
+I am Fazeela Muskan, currently pursuing B.Tech in Computer Science
+and Engineering (Data Science) from Mother Theresa Institute of
+Engineering and Technology with a CGPA of 9.08. I am interested
+in software development and have a strong foundation in Java,
+React.js, Spring Boot, MySQL and MongoDB. I enjoy building
+practical applications, working with new technologies and
+continuously improving my technical and problem-solving skills.
   </p>
 <div
   style={{
@@ -386,16 +393,17 @@ cursor: "pointer",
       gap: "25px",
     }}
   >
-    {[
-      { icon: <FaJava />, name: "Java" },
-      { icon: <FaReact />, name: "React.js" },
-      { icon: <SiSpringboot />, name: "Spring Boot" },
-      { icon: <SiMysql />, name: "MySQL" },
-      { icon: <FaHtml5 />, name: "HTML" },
-      { icon: <FaCss3Alt />, name: "CSS" },
-      { icon: <SiJavascript />, name: "JavaScript" },
-      { icon: <FaGithub />, name: "GitHub" },
-    ].map((skill, index) => (
+{[
+  { icon: <FaJava />, name: "Java" },
+  { icon: <FaReact />, name: "React.js" },
+  { icon: <SiSpringboot />, name: "Spring Boot" },
+  { icon: <SiMysql />, name: "MySQL" },
+  { icon: <SiMongodb />, name: "MongoDB" },
+  { icon: <SiPython />, name: "Python" },
+  { icon: <FaHtml5 />, name: "HTML" },
+  { icon: <FaCss3Alt />, name: "CSS" },
+  { icon: <SiJavascript />, name: "JavaScript" },
+].map((skill, index) => (
       <div
         key={index}
         style={{
@@ -474,13 +482,14 @@ cursor: "pointer",
       }}
     >
       <h3 style={{ color: "#14B8A6" }}>
-        Vehicle Booking Management System
-      </h3>
+  Automation of Travel Agency
+</h3>
 
-      <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
-        Built a full-stack vehicle reservation system with
-        booking, cancellation and route management features.
-      </p>
+     <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
+  Developed a vehicle booking management system with
+  booking, cancellation and route management
+  functionalities.
+</p>
 
       <p style={{ marginTop: "15px" }}>
         React.js • Spring Boot • MySQL
@@ -503,41 +512,43 @@ cursor: "pointer",
         AI Expense Tracker
       </h3>
 
-      <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
-        Developed an application to track and analyze
-        daily expenses with an intuitive dashboard.
-      </p>
+     <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
+  Developed an application to track and analyze daily
+  expenses with an AI Assistant. Users can visualize
+  spending patterns and manage finances efficiently
+  through a responsive interface.
+</p>
 
-      <p style={{ marginTop: "15px" }}>
-        React.js • Node.js • Express.js • MongoDB
-      </p>
+    <p style={{ marginTop: "15px" }}>
+  React.js • Node.js • Express.js • MongoDB • Groq AI
+</p>
     </div>
+{/* Project 3 */}
+<div
+  style={{
+    width: "350px",
+    padding: "30px",
+    borderRadius: "20px",
+    background: "rgba(255,255,255,0.05)",
+    backdropFilter: "blur(10px)",
+    border: "1px solid rgba(20,184,166,0.2)",
+    textAlign: "left",
+  }}
+>
+  <h3 style={{ color: "#14B8A6" }}>
+    AI Interview Preparation Platform
+  </h3>
 
-    {/* Project 3 */}
-    <div
-      style={{
-        width: "350px",
-        padding: "30px",
-        borderRadius: "20px",
-        background: "rgba(255,255,255,0.05)",
-        backdropFilter: "blur(10px)",
-        border: "1px solid rgba(20,184,166,0.2)",
-        textAlign: "left",
-      }}
-    >
-      <h3 style={{ color: "#14B8A6" }}>
-        Portfolio Website
-      </h3>
+  <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
+    Developed an AI-powered interview preparation platform
+    featuring resume analysis, mock interviews, performance
+    analytics and leaderboard functionality.
+  </p>
 
-      <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
-        Designed and developed a responsive portfolio
-        website to showcase projects and technical skills.
-      </p>
-
-      <p style={{ marginTop: "15px" }}>
-        React.js • HTML • CSS • JavaScript
-      </p>
-    </div>
+  <p style={{ marginTop: "15px" }}>
+    React.js • Node.js • Express.js • MongoDB • Groq API
+  </p>
+</div>
   </div>
 </section>
 {/* Certifications Section */}
@@ -619,7 +630,106 @@ cursor: "pointer",
       </p>
 
       <p style={{ marginTop: "15px" }}>
-        Verbal communication, public speaking and workplace communication.
+  Importance of communication, communication barriers,
+  verbal and non-verbal communication.
+</p>
+    </div>
+  </div>
+</section>
+{/* Achievements Section */}
+<section
+  id="achievements"
+  style={{
+    background: "#0B1120",
+    padding: "100px 80px",
+    color: "white",
+    textAlign: "center",
+  }}
+>
+  <h2
+    style={{
+      color: "#14B8A6",
+      fontSize: "3rem",
+      marginBottom: "20px",
+    }}
+  >
+    Achievements & Activities
+  </h2>
+
+  <p
+    style={{
+      color: "#CBD5E1",
+      marginBottom: "50px",
+    }}
+  >
+    Highlights from my academic and co-curricular journey.
+  </p>
+
+  <div
+    style={{
+      display: "flex",
+      justifyContent: "center",
+      gap: "25px",
+      flexWrap: "wrap",
+    }}
+  >
+    <div
+      style={{
+        width: "300px",
+        padding: "30px",
+        borderRadius: "20px",
+        background: "rgba(255,255,255,0.05)",
+        backdropFilter: "blur(10px)",
+        border: "1px solid rgba(20,184,166,0.2)",
+      }}
+    >
+      <h3 style={{ color: "#14B8A6" }}>
+        Data Science Workshop
+      </h3>
+
+      <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
+        Participated in a Data Science workshop and gained
+        exposure to data science concepts and applications.
+      </p>
+    </div>
+
+    <div
+      style={{
+        width: "300px",
+        padding: "30px",
+        borderRadius: "20px",
+        background: "rgba(255,255,255,0.05)",
+        backdropFilter: "blur(10px)",
+        border: "1px solid rgba(20,184,166,0.2)",
+      }}
+    >
+      <h3 style={{ color: "#14B8A6" }}>
+        Debate Competition
+      </h3>
+
+      <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
+        Secured first prize in a debate competition,
+        demonstrating communication and public speaking skills.
+      </p>
+    </div>
+
+    <div
+      style={{
+        width: "300px",
+        padding: "30px",
+        borderRadius: "20px",
+        background: "rgba(255,255,255,0.05)",
+        backdropFilter: "blur(10px)",
+        border: "1px solid rgba(20,184,166,0.2)",
+      }}
+    >
+      <h3 style={{ color: "#14B8A6" }}>
+        Blockchain Research Paper
+      </h3>
+
+      <p style={{ marginTop: "15px", color: "#CBD5E1" }}>
+        Presented a research paper on Blockchain at
+        DATASTORM-2K26 at Kuppam Engineering College.
       </p>
     </div>
   </div>
